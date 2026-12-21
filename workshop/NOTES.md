@@ -32,6 +32,12 @@ Last updated: 21 December 2026.
 - **Payment logos:** built by `tools/paylogos.py` from Simple Icons (CC0), with a drawn Mastercard mark.
 - **Example products:** two "[Example]" placeholder boxes stay in the shop for now. Kept on purpose for now.
 - **Phone footer:** two columns (Help and Shop), with the small print in one row. Computers and tablets show four columns.
+- **Shop menu:** Android boxes, Linux boxes, Streaming sticks, Remotes and accessories. The links open `Shop.html?type=android|linux|stick`.
+- **Ask us panel:** opens from the header, the phone menu and "Ask us first" on product pages. No floating chat button, because it covers the product on phones. WhatsApp number, email and reply time are placeholders.
+- **Delivery date:** worked out by `gtArrive()` in each page: [2pm] cut-off, up to 2 working days, skips weekends and England and Wales bank holidays to the end of 2027. Cut-off and speed are examples.
+- **Price box:** always says no channels or subscriptions are included. The Trustpilot slot stays a placeholder until there are real reviews.
+- **Accessories:** `Accessories.dc.html` and "Goes well with" on product pages. All accessories and prices are examples. The list for search is `gtAcc()`.
+- **Stock labels:** the two "[Example]" products show what pre-order and out of stock look like.
 - **Tablet header (761 to 1023px):** uses the phone-style menu button.
 
 ## Still to do on the demo (optional)
