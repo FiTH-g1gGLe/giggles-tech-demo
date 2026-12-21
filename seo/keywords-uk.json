@@ -1,0 +1,1874 @@
+{
+ "about": {
+  "what": "UK Google keyword research for Giggle's Tech",
+  "source": "Semrush (keyword metrics v4) via Composio",
+  "country": "UK",
+  "data_month": "2026-11",
+  "collected": "2026-12-21",
+  "fields": {
+   "monthly_searches_uk": "average Google searches per month in the UK (20 means 'very few', the lowest figure Semrush gives)",
+   "difficulty_0_100": "how hard it is to reach page one of Google (higher is harder; null means too few searches to score)",
+   "ad_competition_0_100": "how many advertisers bid on it in Google Ads",
+   "cpc_raw": "Semrush's cost-per-click figure, unit not confirmed",
+   "intent": "what the searcher wants: INFORMATIONAL (learning), COMMERCIAL (comparing), TRANSACTIONAL (ready to buy), NAVIGATIONAL (looking for a brand)",
+   "google_features": "what else Google shows for this search (AI_OVERVIEW means Google writes an AI answer at the top)",
+   "trend_12m_pct": "searches over the last 12 months, oldest first, as % of the busiest month"
+  },
+  "cost": "62 lookups, about 0.40 US dollars"
+ },
+ "page_plan": {
+  "home": {
+   "page": "Home",
+   "target": [
+    "android tv box",
+    "android box",
+    "tv box",
+    "smart tv box",
+    "android tv box uk",
+    "set top box"
+   ]
+  },
+  "shop": {
+   "page": "Shop all boxes",
+   "target": [
+    "best android tv box",
+    "best android tv box uk",
+    "4k android tv box",
+    "4k tv box",
+    "android box uk",
+    "cheap android tv box"
+   ]
+  },
+  "sticks": {
+   "page": "Streaming sticks (new category page)",
+   "target": [
+    "android tv stick",
+    "streaming stick"
+   ]
+  },
+  "iptv": {
+   "page": "IPTV boxes (new category page)",
+   "target": [
+    "iptv box",
+    "iptv set top box",
+    "best tv box for iptv",
+    "best iptv box uk"
+   ],
+   "note": "Sell the hardware only. Never mention free channels, 'fully loaded' or anything that suggests unpaid TV."
+  },
+  "linux": {
+   "page": "Linux boxes / Mira X-5200 BT",
+   "target": [
+    "linux tv box",
+    "linux set top box"
+   ]
+  },
+  "products": {
+   "page": "Each product page",
+   "target": [
+    "amiko a14 green",
+    "amiko a14",
+    "amiko a14 green plus",
+    "amiko a11 blu",
+    "amiko a11",
+    "amiko a11 link",
+    "amiko mira x-5200 bt"
+   ],
+   "note": "Put the exact model name in the page title, the main heading and the web address."
+  },
+  "about": {
+   "page": "About Amiko",
+   "target": [
+    "amiko",
+    "amiko uk",
+    "amiko box",
+    "amiko stb",
+    "amiko remote",
+    "amiko android box"
+   ]
+  },
+  "guides": {
+   "page": "Buying guides to write (blog)",
+   "target": [
+    "firestick alternative",
+    "nvidia shield alternative",
+    "android tv box vs firestick",
+    "google tv box",
+    "what is an android tv box"
+   ],
+   "note": "Honest comparison articles. These get quoted in Google's AI answers."
+  },
+  "competitor_alternatives": {
+   "page": "Comparison guides vs other brands",
+   "target": [
+    "formuler box",
+    "formuler z11",
+    "mag box",
+    "buzz tv"
+   ],
+   "note": "People searching for rival brands. Fair, accurate comparisons only."
+  },
+  "setup": {
+   "page": "Setup guides",
+   "target": [
+    "android tv box setup",
+    "how to connect android box to tv",
+    "android box not connecting to wifi",
+    "learning remote"
+   ]
+  },
+  "ask_paul": {
+   "page": "Only if Amiko satellite receivers are in the range",
+   "target": [
+    "freesat box",
+    "satellite box",
+    "amiko alien"
+   ],
+   "note": "Big searches (freesat box 9,900 a month). Ask Paul whether Giggle's Tech can sell Amiko satellite receivers."
+  },
+  "avoid": {
+   "page": "Do not target",
+   "target": [
+    "kodi box"
+   ],
+   "note": "Linked in the UK with illegal 'fully loaded' boxes. Bad for trust and for Google Ads approval."
+  }
+ },
+ "keywords": [
+  {
+   "group": "category",
+   "keyword": "freesat box",
+   "monthly_searches_uk": 9900,
+   "difficulty_0_100": 30,
+   "cpc_raw": 17,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "TRANSACTIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    100,
+    81,
+    81,
+    81,
+    81,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android tv box",
+   "monthly_searches_uk": 6600,
+   "difficulty_0_100": 43,
+   "cpc_raw": 15,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    54,
+    29,
+    54,
+    66,
+    44,
+    36,
+    36,
+    29,
+    54,
+    44,
+    44
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android box",
+   "monthly_searches_uk": 3600,
+   "difficulty_0_100": 28,
+   "cpc_raw": 13,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "IMAGE_PACK",
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    54,
+    54,
+    66,
+    43,
+    54,
+    54,
+    28,
+    36,
+    54,
+    54,
+    54
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "tv box",
+   "monthly_searches_uk": 2900,
+   "difficulty_0_100": 41,
+   "cpc_raw": 121,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    81,
+    100,
+    65,
+    54,
+    54,
+    65,
+    54,
+    65,
+    54,
+    65,
+    65,
+    65
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "satellite box",
+   "monthly_searches_uk": 2400,
+   "difficulty_0_100": 11,
+   "cpc_raw": 33,
+   "ad_competition_0_100": 10,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "IMAGE_PACK",
+    "PEOPLE_ALSO_ASK",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    44,
+    52,
+    100,
+    66,
+    52,
+    52,
+    100,
+    80,
+    3,
+    3,
+    27,
+    20
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "best android tv box",
+   "monthly_searches_uk": 1900,
+   "difficulty_0_100": 41,
+   "cpc_raw": 16,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    82,
+    82,
+    65,
+    65,
+    55,
+    55,
+    55,
+    44,
+    65,
+    65,
+    65
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android tv stick",
+   "monthly_searches_uk": 1900,
+   "difficulty_0_100": 28,
+   "cpc_raw": 15,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    80,
+    66,
+    52,
+    52,
+    66,
+    66,
+    44,
+    44,
+    52,
+    80,
+    80
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "iptv player",
+   "monthly_searches_uk": 1900,
+   "difficulty_0_100": 27,
+   "cpc_raw": 56,
+   "ad_competition_0_100": 33,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    55,
+    55,
+    66,
+    83,
+    66,
+    100,
+    66,
+    66,
+    55,
+    100,
+    100,
+    66
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "streaming stick",
+   "monthly_searches_uk": 1000,
+   "difficulty_0_100": 37,
+   "cpc_raw": 30,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    81,
+    81,
+    81,
+    81,
+    62,
+    81,
+    62,
+    62,
+    62,
+    81,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "set top box",
+   "monthly_searches_uk": 1000,
+   "difficulty_0_100": 28,
+   "cpc_raw": 46,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "SITELINKS",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    80,
+    62,
+    80,
+    55,
+    44,
+    44,
+    44,
+    44,
+    62,
+    36,
+    36
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "google tv box",
+   "monthly_searches_uk": 1000,
+   "difficulty_0_100": 49,
+   "cpc_raw": 22,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    81,
+    55,
+    55,
+    62,
+    62,
+    55,
+    81,
+    55,
+    62,
+    100,
+    81,
+    81
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "smart tv box",
+   "monthly_searches_uk": 1000,
+   "difficulty_0_100": 30,
+   "cpc_raw": 16,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    70,
+    100,
+    70,
+    50,
+    40,
+    50,
+    70,
+    70,
+    80,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "iptv box",
+   "monthly_searches_uk": 880,
+   "difficulty_0_100": 34,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    79,
+    63,
+    63,
+    100,
+    42,
+    33,
+    42,
+    42,
+    33,
+    42,
+    54,
+    42
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "streaming box",
+   "monthly_searches_uk": 720,
+   "difficulty_0_100": 51,
+   "cpc_raw": 154,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    46,
+    46,
+    25,
+    37,
+    100,
+    31,
+    46,
+    20,
+    16,
+    20,
+    20,
+    25
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "mag box",
+   "monthly_searches_uk": 590,
+   "difficulty_0_100": 10,
+   "cpc_raw": 31,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "IMAGE_PACK",
+    "PEOPLE_ALSO_ASK",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    49,
+    49,
+    73,
+    59,
+    59,
+    59,
+    49,
+    49,
+    88,
+    49,
+    39
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "firestick alternative",
+   "monthly_searches_uk": 590,
+   "difficulty_0_100": 25,
+   "cpc_raw": 44,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "DISCUSSIONS_AND_FORUMS",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    59,
+    59,
+    72,
+    48,
+    48,
+    59,
+    26,
+    39,
+    48,
+    48,
+    72
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "formuler box",
+   "monthly_searches_uk": 390,
+   "difficulty_0_100": 30,
+   "cpc_raw": 12,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "SITELINKS",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    54,
+    54,
+    44,
+    29,
+    36,
+    44,
+    36,
+    36,
+    36,
+    54,
+    36
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "buzz tv",
+   "monthly_searches_uk": 390,
+   "difficulty_0_100": 14,
+   "cpc_raw": 17,
+   "ad_competition_0_100": 99,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    36,
+    54,
+    29,
+    54,
+    36,
+    100,
+    100,
+    54,
+    44,
+    66,
+    36,
+    36
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "kodi box",
+   "monthly_searches_uk": 390,
+   "difficulty_0_100": 28,
+   "cpc_raw": 60,
+   "ad_competition_0_100": 96,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    83,
+    83,
+    83,
+    54,
+    83,
+    54,
+    54,
+    42,
+    67,
+    67,
+    67
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android tv box uk",
+   "monthly_searches_uk": 320,
+   "difficulty_0_100": 37,
+   "cpc_raw": 15,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    67,
+    67,
+    67,
+    67,
+    67,
+    67,
+    43,
+    43,
+    54,
+    43,
+    54
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "formuler z11",
+   "monthly_searches_uk": 320,
+   "difficulty_0_100": 16,
+   "cpc_raw": 15,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "KNOWLEDGE_PANEL",
+    "PEOPLE_ALSO_ASK",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    67,
+    67,
+    67,
+    28,
+    44,
+    44,
+    44,
+    23,
+    44,
+    44,
+    44
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko",
+   "monthly_searches_uk": 260,
+   "difficulty_0_100": 38,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [
+    "NAVIGATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    54,
+    44,
+    44,
+    35,
+    35,
+    28,
+    100,
+    44,
+    35,
+    44,
+    35,
+    44
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "best android tv box uk",
+   "monthly_searches_uk": 260,
+   "difficulty_0_100": 36,
+   "cpc_raw": 15,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "SITELINKS",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    82,
+    66,
+    100,
+    82,
+    82,
+    66,
+    53,
+    53,
+    82,
+    66,
+    66
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android box uk",
+   "monthly_searches_uk": 140,
+   "difficulty_0_100": 32,
+   "cpc_raw": 21,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    65,
+    42,
+    65,
+    53,
+    26,
+    34,
+    34,
+    34,
+    53,
+    42,
+    42
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "4k tv box",
+   "monthly_searches_uk": 140,
+   "difficulty_0_100": 35,
+   "cpc_raw": 19,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES"
+   ],
+   "trend_12m_pct": [
+    65,
+    42,
+    100,
+    100,
+    80,
+    53,
+    53,
+    19,
+    19,
+    15,
+    19,
+    35
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "4k android tv box",
+   "monthly_searches_uk": 110,
+   "difficulty_0_100": 28,
+   "cpc_raw": 14,
+   "ad_competition_0_100": 100,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    66,
+    66,
+    66,
+    66,
+    42,
+    52,
+    42,
+    42,
+    66,
+    52,
+    66
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "iptv set top box",
+   "monthly_searches_uk": 110,
+   "difficulty_0_100": 16,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [
+    "INFORMATIONAL",
+    "COMMERCIAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "SITELINKS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "POPULAR_PRODUCTS",
+    "RELATED_SEARCHES",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    63,
+    51,
+    40,
+    51,
+    23,
+    51,
+    63,
+    40,
+    29,
+    40,
+    29
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "nvidia shield alternative",
+   "monthly_searches_uk": 110,
+   "difficulty_0_100": 28,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 99,
+   "intent": [
+    "INFORMATIONAL"
+   ],
+   "google_features": [
+    "PEOPLE_ALSO_ASK",
+    "REVIEWS",
+    "VIDEO_CAROUSEL",
+    "VIDEO",
+    "RELATED_SEARCHES",
+    "DISCUSSIONS_AND_FORUMS",
+    "AI_OVERVIEW"
+   ],
+   "trend_12m_pct": [
+    100,
+    78,
+    100,
+    64,
+    50,
+    78,
+    78,
+    50,
+    78,
+    64,
+    64,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "cheap android tv box",
+   "monthly_searches_uk": 110,
+   "difficulty_0_100": null,
+   "cpc_raw": 23,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    63,
+    63,
+    75,
+    75,
+    63,
+    50,
+    75,
+    75,
+    75
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko box",
+   "monthly_searches_uk": 70,
+   "difficulty_0_100": null,
+   "cpc_raw": 47,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    80,
+    52,
+    19,
+    100,
+    23,
+    9,
+    14,
+    14,
+    9,
+    9,
+    52,
+    14
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android 14 tv box",
+   "monthly_searches_uk": 70,
+   "difficulty_0_100": null,
+   "cpc_raw": 14,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    66,
+    100,
+    66,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    23,
+    80,
+    52
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a11",
+   "monthly_searches_uk": 50,
+   "difficulty_0_100": null,
+   "cpc_raw": 14,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    82,
+    23,
+    11,
+    23,
+    11,
+    41,
+    11,
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "best iptv box uk",
+   "monthly_searches_uk": 50,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    42,
+    70,
+    70,
+    100,
+    56,
+    42,
+    42,
+    70,
+    70,
+    70,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a14 green",
+   "monthly_searches_uk": 40,
+   "difficulty_0_100": null,
+   "cpc_raw": 32,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    0,
+    18,
+    45,
+    18,
+    36,
+    27,
+    36,
+    18,
+    18,
+    18,
+    45,
+    100
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "best tv box for iptv",
+   "monthly_searches_uk": 30,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    27,
+    27,
+    100,
+    56,
+    56,
+    100,
+    27,
+    27,
+    12,
+    27,
+    12,
+    27
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "android tv box setup",
+   "monthly_searches_uk": 30,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 34,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    22,
+    55,
+    100,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    44,
+    33,
+    33
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko uk",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 54,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a14",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 46,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a14 green plus",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    0,
+    0,
+    0,
+    100,
+    28,
+    57,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a11 blu",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 97,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko a11 link",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 99,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko mira",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko mira x-5200 bt",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 99,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    20,
+    80,
+    20,
+    40,
+    20,
+    20,
+    20,
+    20,
+    100,
+    80,
+    40,
+    40
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko alien",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko stb",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko android box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko remote",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android tv box with voice remote",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 0,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    0,
+    0,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "linux set top box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "linux tv box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 99,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "mag 524",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "android tv box with ethernet",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 98,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "wifi 6 tv box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "category",
+   "keyword": "plex box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 13,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "what is an android tv box",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 19,
+   "ad_competition_0_100": 84,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    20,
+    0,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    100,
+    80,
+    80
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "android tv box vs firestick",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 89,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "how to connect android box to tv",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 4,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "android box not connecting to wifi",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "learning remote",
+   "monthly_searches_uk": 20,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 100,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "group": "brand",
+   "keyword": "amiko mira x-5200",
+   "monthly_searches_uk": null,
+   "difficulty_0_100": null,
+   "cpc_raw": null,
+   "ad_competition_0_100": null,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": []
+  },
+  {
+   "group": "questions",
+   "keyword": "how to set up android tv box",
+   "monthly_searches_uk": 0,
+   "difficulty_0_100": null,
+   "cpc_raw": 0,
+   "ad_competition_0_100": 33,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "group": "questions",
+   "keyword": "do i need an android tv box",
+   "monthly_searches_uk": null,
+   "difficulty_0_100": null,
+   "cpc_raw": null,
+   "ad_competition_0_100": null,
+   "intent": [],
+   "google_features": [],
+   "trend_12m_pct": []
+  }
+ ]
+}
