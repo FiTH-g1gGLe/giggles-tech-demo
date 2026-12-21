@@ -16,7 +16,7 @@ a{color:#000}a:hover{color:#4a4f57}
 a:focus-visible,button:focus-visible{outline:3px solid #FF5A1F;outline-offset:3px}
 .cmp{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px}
 .cmp th,.cmp td{padding:16px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #dcdfe4}
-@media (min-width: 761px){ .hdr-drop{display:none !important} }
+@media (min-width: 1024px){ .hdr-drop{display:none !important} }
 @media (max-width: 760px){
  .hdr-nav{display:none !important} .hdr-mob{display:flex !important} .hdr-in{padding:12px 20px !important}
  .pwrap{flex-direction:column !important; flex-wrap:nowrap !important; gap:18px !important; padding:12px 20px 48px !important}
@@ -46,6 +46,11 @@ svg{flex-shrink:0}
 @media (max-width: 760px){ .hdr-in{flex-wrap:wrap !important; column-gap:12px !important} .hdr-in > a[href="index.html"]{flex:1 1 0; min-width:0; gap:8px !important} .hdr-in > a[href="index.html"] svg{width:30px; height:30px} .hdr-in a[href="index.html"] span{font-size:15px !important; overflow:hidden; text-overflow:ellipsis} .hdr-mob{flex:none; margin-left:0 !important} .hdr-mob > a{padding:0 10px !important} }
 /*hdrfix*/
 
+@media (min-width: 761px) and (max-width: 1023px){ .hdr-nav{display:none !important} .hdr-mob{display:flex !important; flex:none} }
+footer .ft-brand{flex-basis:300px}
+@media (min-width: 761px) and (max-width: 1023px){ footer .ft-brand{flex:1 1 100% !important} }
+@media (max-width: 760px){ footer a[style*="#c9ccd1"]{display:block; padding:9px 0} footer div[style*="flex: 1 1 170px"]{gap:2px !important} }
+/*uifix*/
 </style>
 
 <style>html,body{margin:0} #gt-root{min-height:100vh}</style>
