@@ -48,7 +48,7 @@ Searches for the exact Amiko model names are small: 20 to 70 a month each. Most 
    - Honest comparisons with Formuler, MAG and Buzz TV.
 
    These are easy to rank for and get quoted in Google's AI answers.
-6. **Ask Paul:** can we sell Amiko **satellite** receivers? "freesat box" (9,900) and "satellite box" (2,400) are the biggest and easiest searches on the list.
+6. **Check with Amiko:** can we sell Amiko **satellite** receivers? "freesat box" (9,900) and "satellite box" (2,400) are the biggest and easiest searches on the list.
 7. **Never target "kodi box".** In the UK it's linked to illegal "fully loaded" boxes.
 
 Google shows an AI answer at the top of almost every search here. Clear specs, honest guides and real reviews are what those answers quote.

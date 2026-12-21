@@ -117,14 +117,14 @@
     "learning remote"
    ]
   },
-  "ask_paul": {
+  "ask_amiko": {
    "page": "Only if Amiko satellite receivers are in the range",
    "target": [
     "freesat box",
     "satellite box",
     "amiko alien"
    ],
-   "note": "Big searches (freesat box 9,900 a month). Ask Paul whether Giggle's Tech can sell Amiko satellite receivers."
+   "note": "Big searches (freesat box 9,900 a month). Check whether Giggle's Tech can sell Amiko satellite receivers."
   },
   "avoid": {
    "page": "Do not target",
