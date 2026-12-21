@@ -49,7 +49,16 @@ svg{flex-shrink:0}
 @media (min-width: 761px) and (max-width: 1023px){ .hdr-nav{display:none !important} .hdr-mob{display:flex !important; flex:none} }
 footer .ft-brand{flex-basis:300px}
 @media (min-width: 761px) and (max-width: 1023px){ footer .ft-brand{flex:1 1 100% !important} }
-@media (max-width: 760px){ footer a[style*="#c9ccd1"]{display:block; padding:9px 0} footer div[style*="flex: 1 1 170px"]{gap:2px !important} }
+@media (max-width: 760px){
+ footer > div:first-child{padding:40px 20px 24px !important; gap:28px 16px !important}
+ footer .ft-col{flex:1 1 calc(50% - 8px) !important; min-width:0; gap:0 !important}
+ footer .ft-col a{display:block; padding:9px 0; font-size:15px}
+ footer .ft-col > div{margin-bottom:4px}
+ footer .ft-legal{flex:1 1 100% !important; flex-direction:row !important; flex-wrap:wrap; column-gap:20px !important; border-top:1px solid #2a2d33; padding-top:12px}
+ footer .ft-legal > div{display:none}
+ footer .ft-legal a{font-size:14px}
+ footer > div:last-child{padding:16px 20px 28px !important}
+}
 /*uifix*/
 </style>
 
