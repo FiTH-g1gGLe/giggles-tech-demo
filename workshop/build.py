@@ -60,6 +60,23 @@ def squeeze(nodes):
             n[2] = squeeze(n[2]); out.append(n)
     return out
 
+SITE = 'https://fith-g1ggle.github.io/giggles-tech-demo/'
+# One plain sentence per page for Google and link previews. Keep app claims out: the boxes aren't Google certified.
+DESC = {
+ 'Home': 'Amiko Android boxes, Linux boxes and streaming sticks, with free tracked UK delivery and 30 days to change your mind.',
+ 'Shop': 'Every Amiko box and stick we sell. Filter by type, system, price and features.',
+ 'Accessories': 'Spare Amiko remotes, HDMI and Ethernet cables, and UK power supplies.',
+ 'Compare': 'Put up to four Amiko boxes side by side: storage, Wi-Fi, remotes, ports and price.',
+ 'About': 'Who Amiko are, what their boxes do, and what they don’t.',
+ 'Setup': 'Step-by-step setup guides for each Amiko box, and fixes for common problems.',
+ 'Help': 'Delivery, returns, warranty and how to contact Giggle’s Tech.',
+ 'Product': 'Amiko A14 Green: Android 14, 4K HDR10+, 16 GB, IR extender and a remote that learns your TV’s buttons.',
+ 'Product-A14Plus': 'Amiko A14 Green+: Android 14, 32 GB and a backlit Bluetooth voice remote. See how it differs from the A14 Green.',
+ 'Product-A14Pulse': 'Amiko A14 Pulse: Android 14, Wi-Fi 6, 8 GB, and an AV socket for older TVs.',
+ 'Product-A11': 'Amiko A11 Blu: LED clock, backlit voice remote, Gigabit Ethernet and USB 3.0. Runs Android 11.',
+ 'Product-A11Link': 'Amiko A11 Link: a 4K HDMI stick with Android 11 and a Bluetooth voice remote.',
+ 'Product-Mira': 'Amiko Mira X-5200 BT: a 4K box that runs Linux, with a backlit remote.',
+}
 RUNTIME_FILES = ['morphdom.min.js', 'gt-runtime.js']
 
 def convert(f):
@@ -84,6 +101,10 @@ def convert(f):
     else:
         m2 = re.search(r'<script type="text/x-dc"[^>]*>(.*?)</script>', s, re.S)
         if m2: logic = m2.group(1)
+    name = f.replace('.dc.html', '')
+    d = html.escape(DESC.get(name, ''))
+    meta = f'<meta name="description" content="{d}">\n<meta property="og:description" content="{d}">\n' if d else ''
+    meta += f'<meta property="og:title" content="{title} | Giggle\'s Tech">\n<meta property="og:type" content="website">\n<meta property="og:url" content="{SITE}{page_name(f)}">\n<meta property="og:image" content="{SITE}img/share.png">\n<meta name="twitter:card" content="summary_large_image">'
     tj = json.dumps(tree, ensure_ascii=False).replace('</', '<\\/')
     lj = logic.replace('</script', '<\\/script')
     out = f'''<!doctype html>
@@ -93,6 +114,7 @@ def convert(f):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>{title} | Giggle's Tech (demo)</title>
+{meta}
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 {head_extra}
 <style>html,body{{margin:0}} #gt-root{{min-height:100vh}}</style>

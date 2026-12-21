@@ -21,13 +21,17 @@ Last updated: 21 December 2026.
 
 ## Decisions
 
+- **Apps (important):** the boxes are NOT Google certified. Netflix, Disney+ and similar apps don't work on any of them. Never claim or hint that they do, and don't mention Google Play or Widevine as a selling point. Every product page says so above the Add to basket button. Say "Android boxes", not "Android TV". Only name an app as working once it has been tested on the real box. Don't use pictures that show app tiles.
+- **Copy style:** plain facts, no slogan headings, no "real person", no setup time until it has been timed. Each product page has its own layout and its own questions. The owner's own experience goes in the [Your words here] boxes.
+- **Reviews:** no example ratings anywhere. One blank sample shows the layout. This replaces the older note below.
+
 - **Wording:** call the shop an "Amiko specialist", never "partner" or "distributor". Use "authorised" only once confirmed in writing. Say "Genuine Amiko products", not "Official".
 - **No personal information about the owner** on the site: no about-me page, no photo, no story.
 - **Look:** clean and light. Orange `#FF5A1F` on black and white, with the Archivo font. Logo: the angular G with a slash, and the GIGGLE'S TECH wordmark.
 - **Amiko logo:** fine for the demo. The live site needs written permission and an official logo pack.
 - **IPTV:** mention it only in specs. Never say "free channels", "fully loaded" or "kodi box".
 - **Mira X-5200 BT:** sell it as a light, quick Linux box with no bloat, not on its IPTV features.
-- **Reviews:** all reviews are examples and say so. Never show "Verified buyer" on demo reviews, because fake reviews are illegal in the UK.
+- **Reviews (older note):** never show "Verified buyer" on demo reviews, because fake reviews are illegal in the UK.
 - **Icons:** Tabler Icons (MIT licence, `npm i @tabler/icons`), outline style, stroke width 1.75, mapped in `tools/icons.json`. Don't use Icons8: the account is on the free plan and the CDN is blocked.
 - **Payment logos:** built by `tools/paylogos.py` from Simple Icons (CC0), with a drawn Mastercard mark.
 - **Example products:** two "[Example]" placeholder boxes stay in the shop for now. Kept on purpose for now.
@@ -36,6 +40,7 @@ Last updated: 21 December 2026.
 - **Ask us panel:** opens from the header, the phone menu and "Ask us first" on product pages. No floating chat button, because it covers the product on phones. WhatsApp number, email and reply time are placeholders.
 - **Delivery date:** worked out by `gtArrive()` in each page: [2pm] cut-off, up to 2 working days, skips weekends and England and Wales bank holidays to the end of 2027. Cut-off and speed are examples.
 - **Price box:** always says no channels or subscriptions are included. The Trustpilot slot stays a placeholder until there are real reviews.
+- **Link previews:** page descriptions are in `DESC` in `build.py`; the picture is `img/share.png`.
 - **Accessories:** `Accessories.dc.html` and "Goes well with" on product pages. All accessories and prices are examples. The list for search is `gtAcc()`.
 - **Stock labels:** the two "[Example]" products show what pre-order and out of stock look like.
 - **Tablet header (761 to 1023px):** uses the phone-style menu button.
