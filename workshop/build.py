@@ -61,16 +61,16 @@ def squeeze(nodes):
     return out
 
 SITE = 'https://fith-g1ggle.github.io/giggles-tech-demo/'
-# One plain sentence per page for Google and link previews. Keep app claims out: the boxes aren't Google certified.
+# One plain sentence per page for Google and link previews.
 DESC = {
  'Home': 'Amiko Android boxes, Linux boxes and streaming sticks, with free tracked UK delivery and 30 days to change your mind.',
  'Shop': 'Every Amiko box and stick we sell. Filter by type, system, price and features.',
  'Accessories': 'Spare Amiko remotes, HDMI and Ethernet cables, and UK power supplies.',
  'Compare': 'Put up to four Amiko boxes side by side: storage, Wi-Fi, remotes, ports and price.',
- 'About': 'Who Amiko are, what their boxes do, and what they don’t.',
+ 'About': 'Who Amiko are and what their Android boxes, Linux box and streaming stick do.',
  'Setup': 'Step-by-step setup guides for each Amiko box, and fixes for common problems.',
  'Help': 'Delivery, returns, warranty and how to contact Giggle’s Tech.',
- 'Product': 'Amiko A14 Green: Android 14, 4K HDR10+, 16 GB, IR extender and a remote that learns your TV’s buttons.',
+ 'Product': 'Amiko A14 Green: Android 14, Google Play Store, 4K HDR10+, 16 GB and a remote that learns your TV’s buttons.',
  'Product-A14Plus': 'Amiko A14 Green+: Android 14, 32 GB and a backlit Bluetooth voice remote. See how it differs from the A14 Green.',
  'Product-A14Pulse': 'Amiko A14 Pulse: Android 14, Wi-Fi 6, 8 GB, and an AV socket for older TVs.',
  'Product-A11': 'Amiko A11 Blu: LED clock, backlit voice remote, Gigabit Ethernet and USB 3.0. Runs Android 11.',

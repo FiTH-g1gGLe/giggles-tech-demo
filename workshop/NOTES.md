@@ -21,7 +21,7 @@ Last updated: 21 December 2026.
 
 ## Decisions
 
-- **Apps (important):** the boxes are NOT Google certified. Netflix, Disney+ and similar apps don't work on any of them. Never claim or hint that they do, and don't mention Google Play or Widevine as a selling point. Every product page says so above the Add to basket button. Say "Android boxes", not "Android TV". Only name an app as working once it has been tested on the real box. Don't use pictures that show app tiles.
+- **Apps:** the Google Play Store, Plex and Kodi work on the Android boxes (owner confirmed 21 Dec 2026), so say so. The Mira runs Linux and has none of them. Never claim or hint that Netflix, Disney+ or similar work, and don't show their logos. The owner doesn't want a warning about them on the site either, so just leave them out. Mention Kodi only as an app that works, never "kodi box" or "fully loaded". Don't use the HD streaming (Widevine) claim. Say "Android boxes", not "Android TV".
 - **Copy style:** plain facts, no slogan headings, no "real person", no setup time until it has been timed. Each product page has its own layout and its own questions. The owner's own experience goes in the [Your words here] boxes.
 - **Reviews:** no example ratings anywhere. One blank sample shows the layout. This replaces the older note below.
 
